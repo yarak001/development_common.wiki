@@ -1,3 +1,4 @@
+* i18n(internationalization), l10n(localization)
 * Flask-Babel
   * [Flask-Babel](https://flask-babel.tkte.ch/)
   * [Flask-babel을 사용해 홈페이지 국제화를 시도해보자](https://urangurang.github.io/flask-babel/)
