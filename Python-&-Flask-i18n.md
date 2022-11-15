@@ -8,4 +8,4 @@
   * [Flask-Babel-JS](https://pypi.org/project/Flask-Babel-JS/#javascript-api)
   * [po-excel-translate 3.3](https://pypi.org/project/po-excel-translate/)
 * [Flask에서 정적 파일 버저닝 하기 static file versioning](https://thinkoutbox.tistory.com/59)
-* [Python Closue](https://blog.hexabrain.net/347
+* [Python Closue](https://blog.hexabrain.net/347)
